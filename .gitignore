@@ -1,0 +1,8 @@
+resume_bot/.env
+resume_bot/.env.py
+resume_bot/bot.db
+resume_bot/__pycache__/
+.env
+.env.py
+*.db
+__pycache__/
